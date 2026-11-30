@@ -1,5 +1,5 @@
 diff --git a/node_modules/@craftercms/experience-builder/react/GuestProxy.js b/node_modules/@craftercms/experience-builder/react/GuestProxy.js
-index a789064..07e3ff5 100644
+index 82c6ccc..408e07b 100644
 --- a/node_modules/@craftercms/experience-builder/react/GuestProxy.js
 +++ b/node_modules/@craftercms/experience-builder/react/GuestProxy.js
 @@ -19,7 +19,6 @@ import { useGuestContext, useSelector } from './GuestContext';
@@ -12,7 +12,7 @@ index a789064..07e3ff5 100644
  import { filter, take } from 'rxjs/operators';
 @@ -31,6 +30,8 @@ import { forEach } from '@craftercms/studio-ui/utils/array';
  import { isSimple, popPiece, removeLastPiece } from '@craftercms/studio-ui/utils/string';
- import { addAnimation } from '../utils/dom';
+ import { addAnimation, DRAG_SCROLL_INTERVAL, DRAG_SCROLL_MARGIN, DRAG_SCROLL_STEP, getDragScrollBounds, getScrollContainer, scrollContainerBy } from '../utils/dom';
  import { emptyCollectionClass } from '../constants';
 +import dynamic from 'next/dynamic';
 +const $ = dynamic(() => import('../jquery'), { ssr: false });
