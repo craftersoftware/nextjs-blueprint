@@ -76,7 +76,7 @@ const ResponsiveAppBar = () => {
             >
               {navigation?.map((page) => (
                 <MenuItem key={`${page.url}_mobile`} onClick={handleCloseNavMenu} href={page.url} component="a">
-                  <Typography textAlign="center">{page.label}</Typography>
+                  <Typography align="center">{page.label}</Typography>
                 </MenuItem>
               ))}
             </Menu>
